@@ -1,1 +1,1 @@
-Source code for the RP Additions atlas mod.  Create a folder named "RPA" in the /Content/Mods folder and extract the content of this repo into it.
+Source code for the RP Additions atlas mod.  Create a folder named "RPA" in the /Content/Mods folder and extract the contents of the RP-Additions repo into it.  PGD should be located at /mods/RPA/PrimalGameData_RPA if done correctly.
